@@ -1,0 +1,7 @@
+node_modules/
+*.tmp
+*.log
+out.txt
+*.txt
+.DS_Store
+.vscode/
